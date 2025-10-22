@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CD Baby - Get Your Music Everywhere</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="Assets/logos/CD Baby.png" alt="CD Baby" class="logo-img">
+            </div>
+            <div>
+                <ul class="nav-links">
+                    <li><a href="#release">HOW TO RELEASE</a></li>
+                    <li><a href="#why">WHY CD BABY</a></li>
+                    <li><a href="#pricing">PRICING</a></li>
+                    <li><a href="#blog">BLOG</a></li>
+                </ul>
+                <button class="login-btn">LOG IN</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>
+                        GET YOUR<br>
+                        MUSIC<br>
+                        <span class="highlight" id="animated-text">EVERYWHERE.</span>
+                    </h1>
+                    <p class="hero-description">
+                        Share your music on 150+ platforms. Grow your fanbase. Build your<br>
+                        career. With no subscription fees.
+                    </p>
+                    <button class="cta-btn">Get Started</button>
+                </div>
+                <div class="hero-map" id="hero-map-container">
+                </div>
+            </div>
+        </section>
+
+        <section class="platforms">
+            <div class="platform-logos">
+                <img src="Assets/logos/Apple Music.png" alt="Apple Music" class="platform-logo-img">
+                <img src="Assets/logos/YouTube.png" alt="YouTube Music" class="platform-logo-img">
+                <img src="Assets/logos/Tidal.png" alt="Tidal" class="platform-logo-img">
+                <img src="Assets/logos/Spotify.png" alt="Spotify" class="platform-logo-img">
+                <img src="Assets/logos/TikTok.png" alt="TikTok" class="platform-logo-img">
+                <img src="Assets/logos/amazon.png" alt="Amazon Music" class="platform-logo-img">
+                <img src="Assets/logos/Soundcloud.png" alt="SoundCloud" class="platform-logo-img">
+                <!-- Duplicate for seamless loop -->
+                <img src="Assets/logos/Apple Music.png" alt="Apple Music" class="platform-logo-img">
+                <img src="Assets/logos/YouTube.png" alt="YouTube Music" class="platform-logo-img">
+                <img src="Assets/logos/Tidal.png" alt="Tidal" class="platform-logo-img">
+                <img src="Assets/logos/Spotify.png" alt="Spotify" class="platform-logo-img">
+                <img src="Assets/logos/TikTok.png" alt="TikTok" class="platform-logo-img">
+                <img src="Assets/logos/amazon.png" alt="Amazon Music" class="platform-logo-img">
+                <img src="Assets/logos/Soundcloud.png" alt="SoundCloud" class="platform-logo-img">
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stats-image">
+                    <div class="vinyl-container-simple" id="vinyl-animation-container">
+                        <img src="./Assets/left-image/records.svg" alt="Vinyl records" class="records-svg" id="records-svg">
+                        <div class="videos-wrapper">
+                            <div class="vinyl-video-container vinyl-video-bottom" id="video-bottom">
+                                <video autoplay loop muted playsinline class="video-bottom-element">
+                                    <source src="./Assets/left-image/videos/Subtle_Image_Animation_Request~2.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="vinyl-video-container vinyl-video-top" id="video-top">
+                                <video autoplay loop muted playsinline class="video-top-element">
+                                    <source src="./Assets/left-image/videos/Piano_Video_Generation.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="vinyl-video-container vinyl-video-third" id="video-third">
+                                <video autoplay loop muted playsinline class="video-third-element">
+                                    <source src="./Assets/left-image/videos/vecteezy_stage_lights.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-divider">
+                    <div class="slider-container">
+                        <div class="slider-track"></div>
+                        <div class="slider-progress" id="slider-progress"></div>
+                        <div class="slider-dots">
+                            <div class="slider-dot active" data-index="0"></div>
+                            <div class="slider-dot" data-index="1"></div>
+                            <div class="slider-dot" data-index="2"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-content">
+                    <div class="stat-item">
+                        <h2 class="stat-title yellow">$1 BILLION PAID.</h2>
+                        <p class="stat-description">You keep over 90% of your royalties with CD Baby. We only earn when you do — and together we've paid out more than $1 billion to independent artists worldwide.</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2 class="stat-title white">2 MILLION ARTISTS.</h2>
+                        <p class="stat-description">Since 1998, CD Baby has built a global community of over 2 million musicians. We're proud of our 25+ year legacy of empowering independent artists.</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2 class="stat-title white">1 TIME PAYMENT.</h2>
+                        <p class="stat-description">We believe in simple pricing: only $9.99 per single or $14.99 per album, with no annual fees or hidden costs.</p>
+                    </div>
+                    <button class="stats-cta-btn">Get Started</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <div class="step-item">
+                <div class="step-content">
+                    <div class="step-label">STEP 1</div>
+                    <h2 class="step-title">SUBMIT YOUR<br>RELEASE.</h2>
+                    <p class="step-description">Upload your tracks, add cover art and metadata, choose a release date, and distribute to every major streaming platform.</p>
+                </div>
+                <div class="step-visual">
+                    <div id="octopus-container">
+                        <div class="platform-text">Get heard on 150+ platforms</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-content">
+                    <div class="step-label">STEP 2</div>
+                    <h2 class="step-title">PROMOTE YOUR<br>MUSIC.</h2>
+                    <p class="step-description">Access expert marketing tools and promotional resources designed to reach more listeners.</p>
+                </div>
+                <div class="step-visual">
+                    <div id="promote-container" class="step-svg"></div>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-content">
+                    <div class="step-label">STEP 3</div>
+                    <h2 class="step-title">GROW YOUR<br>AUDIENCE.</h2>
+                    <p class="step-description">Use CD Baby dashboard to track streams, sales, and earnings — and discover new ways to turn listeners into lifelong fans.</p>
+                </div>
+                <div class="step-visual">
+                    <div id="grow-audience-container" class="step-svg"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <div class="testimonials-container">
+                <h2 class="testimonials-title">JOIN 2 MILLION ARTISTS AND GROWING, INCLUDING <span class="highlight-name">ALOE BLACC</span></h2>
+                <div class="testimonial-image">
+                    <img src="./Assets/testimonials/Aloe.png" alt="Aloe Blacc" class="testimonial-img">
+                </div>
+                <p class="testimonial-quote">CD Baby makes it super easy to drop a worldwide release on your own schedule. The user interface is simple and the terms are great. The best part is when you see an email with the sales statement. Then you know the music is making an impact on people.</p>
+                <div class="testimonial-nav">
+                    <button class="testimonial-arrow testimonial-prev">←</button>
+                    <button class="testimonial-arrow testimonial-next">→</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const animatedText = document.getElementById('animated-text');
+        const platforms = ['SOUNDCLOUD.', 'AMAZON MUSIC.', 'TIDAL.', 'YOUTUBE.', 'TIKTOK.', 'APPLE MUSIC.', 'SPOTIFY.'];
+        const finalText = 'EVERYWHERE.';
+
+        let currentIndex = 0;
+        let cycleCount = 0;
+        const totalCycles = 3; // Number of full cycles through all platforms
+
+        function getDelay(cycleNumber) {
+            // Start slow, speed up with each cycle
+            if (cycleNumber === 0) return 300;
+            if (cycleNumber === 1) return 200;
+            return 100;
+        }
+
+        function animateText() {
+            if (cycleCount < totalCycles) {
+                animatedText.textContent = platforms[currentIndex];
+                currentIndex++;
+
+                if (currentIndex >= platforms.length) {
+                    currentIndex = 0;
+                    cycleCount++;
+                }
+
+                setTimeout(animateText, getDelay(cycleCount));
+            } else {
+                // Final fast cycle before landing on EVERYWHERE
+                animatedText.textContent = platforms[currentIndex];
+                currentIndex++;
+
+                if (currentIndex < platforms.length) {
+                    // Start map animation before the last few platform names
+                    if (currentIndex === platforms.length - 2) {
+                        startMapAnimation();
+                    }
+                    setTimeout(animateText, 50);
+                } else {
+                    // Land on EVERYWHERE
+                    setTimeout(() => {
+                        animatedText.textContent = finalText;
+                    }, 100);
+                }
+            }
+        }
+
+        // Load map image
+        async function loadSVGInline() {
+            const mapContainer = document.getElementById('hero-map-container');
+            try {
+                // Using PNG image instead since SVG is not available
+                mapContainer.innerHTML = '<img src="Assets/BR World Map 1.png" alt="World Map" class="world-map" id="world-map-svg">';
+                console.log('Map loaded successfully');
+            } catch (error) {
+                console.error('Error loading map:', error);
+            }
+        }
+
+        // Map animation - disabled for PNG image
+        function startMapAnimation() {
+            console.log('startMapAnimation called (disabled for PNG image)');
+            // Animation disabled since we're using a PNG instead of SVG
+            return;
+        }
+
+        // Start animation after page loads
+        window.addEventListener('load', async () => {
+            console.log('Page loaded');
+
+            // Load SVG inline first
+            await loadSVGInline();
+
+            // Start text animation
+            setTimeout(() => {
+                console.log('Starting text animation');
+                animateText();
+            }, 500);
+
+            // Initialize stats slider
+            const sliderDots = document.querySelectorAll('.slider-dot');
+            const sliderProgress = document.getElementById('slider-progress');
+            const statTitles = document.querySelectorAll('.stat-title');
+
+            function updateSlider(index) {
+                // Update dots
+                sliderDots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === index);
+                });
+
+                // Update progress bar position (pixels instead of percentage)
+                const positions = [0, 165, 330]; // Top positions in pixels for each stat
+                sliderProgress.style.top = `${positions[index]}px`;
+
+                // Update titles (only active one is yellow)
+                statTitles.forEach((title, i) => {
+                    title.classList.remove('yellow', 'white');
+                    title.classList.add(i === index ? 'yellow' : 'white');
+                });
+            }
+
+            // Add click handlers to dots
+            sliderDots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    updateSlider(index);
+                });
+            });
+
+            // Auto-advance slider every 3 seconds
+            let currentIndex = 0;
+            setInterval(() => {
+                currentIndex = (currentIndex + 1) % 3;
+                updateSlider(currentIndex);
+
+                // Reset animation when going back to first title (index 0)
+                if (currentIndex === 0) {
+                    resetAnimation();
+                }
+
+                // Trigger animation when moving to the second title (index 1)
+                if (currentIndex === 1) {
+                    triggerFallAnimation();
+                }
+
+                // Trigger float animation when moving to the third title (index 2)
+                if (currentIndex === 2) {
+                    triggerFloatAnimation();
+                }
+            }, 3000);
+
+            // Simple fade animation between videos
+            function resetAnimation() {
+                const videoTop = document.getElementById('video-top');
+                const videoBottom = document.getElementById('video-bottom');
+                const videoThird = document.getElementById('video-third');
+
+                console.log('Showing first video');
+
+                // Show first video, hide others
+                videoBottom.style.opacity = '1';
+                videoTop.style.opacity = '0';
+                videoThird.style.opacity = '0';
+            }
+
+            function triggerFallAnimation() {
+                const videoTop = document.getElementById('video-top');
+                const videoBottom = document.getElementById('video-bottom');
+                const videoThird = document.getElementById('video-third');
+
+                console.log('Fading to second video');
+
+                // Fade to second video
+                videoBottom.style.opacity = '0';
+                videoTop.style.opacity = '1';
+                videoThird.style.opacity = '0';
+            }
+
+            function triggerFloatAnimation() {
+                const videoTop = document.getElementById('video-top');
+                const videoBottom = document.getElementById('video-bottom');
+                const videoThird = document.getElementById('video-third');
+
+                console.log('Fading to third video');
+
+                // Fade to third video
+                videoBottom.style.opacity = '0';
+                videoTop.style.opacity = '0';
+                videoThird.style.opacity = '1';
+            }
+
+            // Load and animate octopus SVG
+            loadOctopusSVG();
+
+            // Load and animate promote SVG
+            loadPromoteSVG();
+
+            // Load and animate grow audience SVG
+            loadGrowAudienceSVG();
+        });
+
+        async function loadOctopusSVG() {
+            const container = document.getElementById('octopus-container');
+            console.log('=== OCTOPUS SVG LOADING ===');
+            console.log('Container:', container);
+            try {
+                const response = await fetch('Assets/third-section-svgs/Octopus.svg?v=' + Date.now());
+                const svgText = await response.text();
+                console.log('SVG fetched, length:', svgText.length);
+                container.innerHTML = svgText;
+
+                const svg = container.querySelector('svg');
+                console.log('SVG element:', svg);
+                if (svg) {
+                    svg.classList.add('octopus-svg');
+
+                    const lines = Array.from(svg.querySelectorAll('line'));
+                    const allChildren = Array.from(svg.children);
+
+                    console.log('Total children:', allChildren.length);
+                    console.log('Total lines:', lines.length);
+
+                    // Find the white box (should remain visible)
+                    const whiteBox = svg.querySelector('path[d*="M268 0V208.546"]');
+                    const whiteCircle = svg.querySelector('path[d*="M373.769 121.591"]');
+
+                    console.log('White box:', whiteBox);
+                    console.log('White circle:', whiteCircle);
+
+                    // Find platform elements by their unique fill colors and positions
+                    // x=0: Apple Music (pink #FF0436)
+                    // x=162-269: TikTok (black box with TikTok logo)
+                    // x=322: Spotify (green #1ED76D)
+                    // x=483: YouTube (red #FF0000)
+                    // x=644: Amazon (orange #FF8100)
+                    const appleMusicRect = svg.querySelector('rect[fill="#FF0436"]');
+                    const tiktokPath = svg.querySelector('path[d*="M269.83 347.974"]'); // Black box
+                    const spotifyRect = svg.querySelector('rect[fill="#1ED76D"]');
+                    const youtubeRect = svg.querySelector('rect[fill="#FF0000"]');
+                    const amazonRect = svg.querySelector('rect[fill="#FF8100"]');
+
+                    console.log('Apple Music rect:', appleMusicRect);
+                    console.log('TikTok path:', tiktokPath);
+                    console.log('Spotify rect:', spotifyRect);
+                    console.log('YouTube rect:', youtubeRect);
+                    console.log('Amazon rect:', amazonRect);
+
+                    // Log which line connects where by checking positions
+                    lines.forEach((line, i) => {
+                        const x1 = line.getAttribute('x1');
+                        const y1 = line.getAttribute('y1');
+                        const x2 = line.getAttribute('x2');
+                        const y2 = line.getAttribute('y2');
+                        console.log(`Line ${i}: x1=${x1}, y1=${y1}, x2=${x2}, y2=${y2}`);
+                    });
+
+                    // Group each platform's elements
+                    function getPlatformElements(startElement) {
+                        const elements = [startElement];
+                        let sibling = startElement.nextElementSibling;
+                        let count = 0;
+                        const maxElements = 10; // Safety limit
+
+                        // Get paths (logo) but skip border rects
+                        while (sibling && count < maxElements) {
+                            if (sibling.tagName === 'rect') {
+                                const fill = sibling.getAttribute('fill');
+                                // If it's another colored platform square, stop
+                                if (fill === '#FF0436' || fill === '#1ED76D' || fill === '#FF0000' || fill === '#FF8100') {
+                                    break;
+                                }
+                                // If it's the white square, stop
+                                if (fill === 'white') {
+                                    break;
+                                }
+                                // Skip border rects (they have stroke attribute)
+                                if (sibling.hasAttribute('stroke')) {
+                                    sibling = sibling.nextElementSibling;
+                                    count++;
+                                    continue;
+                                }
+                                // Otherwise include it
+                                elements.push(sibling);
+                                sibling = sibling.nextElementSibling;
+                                count++;
+                            } else if (sibling.tagName === 'path') {
+                                const fill = sibling.getAttribute('fill');
+                                // Stop at TikTok's black box or white box
+                                if (fill === 'black' || fill === '#000000') {
+                                    break;
+                                }
+                                // Include path elements (logos)
+                                elements.push(sibling);
+                                sibling = sibling.nextElementSibling;
+                                count++;
+                            } else if (sibling.tagName === 'line') {
+                                // Hit a line element, stop
+                                break;
+                            } else {
+                                break;
+                            }
+                        }
+                        return elements;
+                    }
+
+                    // Special handling for TikTok - get all paths after the black box
+                    function getTikTokElements(startPath) {
+                        const elements = [startPath];
+                        let sibling = startPath.nextElementSibling;
+                        // Get the next 4 path elements (TikTok logo paths)
+                        for (let i = 0; i < 4 && sibling; i++) {
+                            if (sibling.tagName === 'path') {
+                                elements.push(sibling);
+                                sibling = sibling.nextElementSibling;
+                            } else {
+                                break;
+                            }
+                        }
+                        return elements;
+                    }
+
+                    const platforms = [
+                        { name: 'AppleMusic', elements: getPlatformElements(appleMusicRect) },
+                        { name: 'TikTok', elements: getTikTokElements(tiktokPath) },
+                        { name: 'Spotify', elements: getPlatformElements(spotifyRect) },
+                        { name: 'YouTube', elements: getPlatformElements(youtubeRect) },
+                        { name: 'Amazon', elements: getPlatformElements(amazonRect) }
+                    ];
+
+                    platforms.forEach(p => {
+                        console.log(`${p.name} has ${p.elements.length} elements`);
+                        p.elements.forEach((el, idx) => {
+                            console.log(`  [${idx}] ${el.tagName} fill=${el.getAttribute('fill')} stroke=${el.getAttribute('stroke')}`);
+                        });
+                    });
+
+                    // Ensure white box elements stay visible
+                    if (whiteBox) {
+                        whiteBox.style.opacity = '1';
+                        whiteBox.style.display = 'block';
+                    }
+                    if (whiteCircle) {
+                        whiteCircle.style.opacity = '1';
+                        whiteCircle.style.display = 'block';
+                    }
+
+                    // Hide all colored background rects and borders immediately (before animation starts)
+                    platforms.forEach(platform => {
+                        platform.elements.forEach(el => {
+                            if (el.tagName === 'rect') {
+                                el.style.opacity = '0';
+                                el.style.display = 'none';
+                            }
+                        });
+                    });
+
+                    // Hide all connecting lines initially and reverse them to draw top-to-bottom
+                    lines.forEach(line => {
+                        line.style.opacity = '0';
+                        const length = line.getTotalLength();
+                        line.style.strokeDasharray = length;
+                        // Start with negative offset to draw from top to bottom
+                        line.style.strokeDashoffset = -length;
+                    });
+
+                    // Hide all platform logo paths (NOT the blue box at top, and rects already hidden above)
+                    platforms.forEach(platform => {
+                        platform.elements.forEach(el => {
+                            // Hide paths (logo graphics)
+                            if (el.tagName === 'path') {
+                                el.style.opacity = '0';
+                            }
+                        });
+                    });
+
+                    // Immediately add original PNG logos to replace the SVG logos
+                    const originalLogos = {
+                        'AppleMusic': 'Assets/logos/octopus logos/original/AppleMusic.png',
+                        'TikTok': 'Assets/logos/octopus logos/original/TikTok.png',
+                        'Spotify': 'Assets/logos/octopus logos/original/Spotify.png',
+                        'YouTube': 'Assets/logos/octopus logos/original/YouTube.png',
+                        'Amazon': 'Assets/logos/octopus logos/original/amazon.png'
+                    };
+
+                    platforms.forEach(platform => {
+                        const firstElement = platform.elements[0];
+                        let x, y, width, height;
+
+                        if (firstElement.tagName === 'rect') {
+                            x = parseFloat(firstElement.getAttribute('x') || 0);
+                            y = parseFloat(firstElement.getAttribute('y') || 0);
+                            width = parseFloat(firstElement.getAttribute('width') || 100);
+                            height = parseFloat(firstElement.getAttribute('height') || 100);
+                        } else if (firstElement.tagName === 'path') {
+                            const bbox = firstElement.getBBox();
+                            x = bbox.x;
+                            y = bbox.y;
+                            width = bbox.width;
+                            height = bbox.height;
+                        }
+
+                        if (x !== undefined && platform.name && originalLogos[platform.name]) {
+                            const svgNS = "http://www.w3.org/2000/svg";
+                            const originalImage = document.createElementNS(svgNS, 'image');
+                            originalImage.setAttributeNS('http://www.w3.org/1999/xlink', 'href', originalLogos[platform.name]);
+
+                            // No padding - fill the full space
+                            originalImage.setAttribute('x', x);
+                            originalImage.setAttribute('y', y);
+                            originalImage.setAttribute('width', width);
+                            originalImage.setAttribute('height', height);
+                            originalImage.setAttribute('class', `initial-logo-${platform.name}`);
+                            originalImage.style.opacity = '0'; // Start hidden, will show during animation
+
+                            svg.appendChild(originalImage);
+                            platform.initialLogoImage = originalImage; // Store reference for later
+                        }
+                    });
+
+                    // Setup Intersection Observer
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                console.log('=== OCTOPUS ANIMATION STARTING ===');
+                                animateOctopus(lines, platforms);
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    }, { threshold: 0.3 });
+
+                    observer.observe(container);
+                    console.log('Observer set up on container');
+
+                    // Store platforms for animation
+                    svg.platformsData = platforms;
+                } else {
+                    console.error('SVG element not found after loading');
+                }
+            } catch (error) {
+                console.error('Error loading octopus SVG:', error);
+            }
+        }
+
+        function animateOctopus(lines, platforms) {
+            console.log('animateOctopus called with', lines.length, 'lines and', platforms.length, 'platforms');
+            console.log('Lines:', lines);
+
+            // Map platforms by name for easier access
+            const platformMap = {};
+            platforms.forEach(p => {
+                console.log(`Platform ${p.name}:`, p.elements.length, 'elements');
+                platformMap[p.name] = p;
+            });
+
+            // Animation sequence
+            let delay = 200;
+            const lineDrawTime = 400;
+            const platformRevealTime = 200;
+
+            // 1. Draw vertical line down from blue box and reveal Spotify at the end
+            setTimeout(() => {
+                lines[0].style.opacity = '1';
+                lines[0].style.transition = `stroke-dashoffset ${lineDrawTime}ms ease-out`;
+                lines[0].style.strokeDashoffset = '0';
+
+                // Reveal Spotify PNG logo AFTER vertical line completes
+                setTimeout(() => {
+                    console.log('Revealing Spotify at junction');
+                    if (platformMap['Spotify'] && platformMap['Spotify'].initialLogoImage) {
+                        platformMap['Spotify'].initialLogoImage.style.transition = `opacity ${platformRevealTime}ms ease-out`;
+                        platformMap['Spotify'].initialLogoImage.style.opacity = '1';
+                    }
+                }, lineDrawTime);
+            }, delay);
+            delay += lineDrawTime + platformRevealTime + 150;
+
+            // 2. Draw horizontal line (left to right)
+            setTimeout(() => {
+                lines[5].style.opacity = '1';
+                lines[5].style.transition = `stroke-dashoffset ${lineDrawTime}ms ease-out`;
+                lines[5].style.strokeDashoffset = '0';
+            }, delay);
+            delay += lineDrawTime + 150;
+
+            // 3. Draw lines to remaining platforms from left to right: AppleMusic, TikTok, YouTube, Amazon
+            // SVG line order: [0]=vertical, [1]=YouTube (x=536), [2]=AppleMusic (x=51),
+            // [3]=Amazon (x=697), [4]=TikTok (x=213), [5]=horizontal
+            const sequence = [
+                { line: lines[2], platform: platformMap['AppleMusic'], name: 'AppleMusic' },
+                { line: lines[4], platform: platformMap['TikTok'], name: 'TikTok' },
+                { line: lines[1], platform: platformMap['YouTube'], name: 'YouTube' },
+                { line: lines[3], platform: platformMap['Amazon'], name: 'Amazon' }
+            ];
+
+            sequence.forEach((item, index) => {
+                setTimeout(() => {
+                    console.log(`Drawing line to ${item.name}`);
+                    // Draw line (from horizontal line down to platform)
+                    if (item.line) {
+                        item.line.style.opacity = '1';
+                        item.line.style.transition = `stroke-dashoffset ${lineDrawTime}ms ease-out`;
+                        item.line.style.strokeDashoffset = '0';
+                    }
+
+                    // Reveal platform PNG logo AFTER line finishes drawing
+                    setTimeout(() => {
+                        console.log(`Revealing ${item.name}`);
+                        if (item.platform && item.platform.initialLogoImage) {
+                            item.platform.initialLogoImage.style.transition = `opacity ${platformRevealTime}ms ease-out`;
+                            item.platform.initialLogoImage.style.opacity = '1';
+                        }
+                    }, lineDrawTime);
+                }, delay + (index * (lineDrawTime + platformRevealTime + 150)));
+            });
+
+            // Calculate when all animations are done and trigger logo flips
+            const totalAnimationTime = delay + (sequence.length * (lineDrawTime + platformRevealTime + 150)) + lineDrawTime + 1000;
+            setTimeout(() => {
+                flipLogos(platformMap);
+            }, totalAnimationTime);
+        }
+
+        function flipLogos(platformMap) {
+            console.log('=== FLIPPING LOGOS ===');
+            const container = document.getElementById('octopus-container');
+            const svg = container.querySelector('svg');
+
+            const newLogos = {
+                'AppleMusic': 'Assets/logos/octopus logos/Teal.png',
+                'TikTok': 'Assets/logos/octopus logos/pandora.png',
+                'Spotify': 'Assets/logos/octopus logos/iheart.png',
+                'YouTube': 'Assets/logos/octopus logos/kkbox.png',
+                'Amazon': 'Assets/logos/octopus logos/note.png'
+            };
+
+            // Animate the flip from initial PNG to new PNG
+            Object.keys(newLogos).forEach((platformName, index) => {
+                setTimeout(() => {
+                    console.log(`Flipping ${platformName}`);
+                    const platform = platformMap[platformName];
+
+                    if (platform && platform.initialLogoImage) {
+                        const originalImage = platform.initialLogoImage;
+                        const firstElement = platform.elements[0];
+                        let x, y, width, height;
+
+                        if (firstElement.tagName === 'rect') {
+                            x = parseFloat(firstElement.getAttribute('x') || 0);
+                            y = parseFloat(firstElement.getAttribute('y') || 0);
+                            width = parseFloat(firstElement.getAttribute('width') || 100);
+                            height = parseFloat(firstElement.getAttribute('height') || 100);
+                        } else if (firstElement.tagName === 'path') {
+                            const bbox = firstElement.getBBox();
+                            x = bbox.x;
+                            y = bbox.y;
+                            width = bbox.width;
+                            height = bbox.height;
+                        }
+
+                        const svgNS = "http://www.w3.org/2000/svg";
+                        const centerX = x + width / 2;
+                        const centerY = y + height / 2;
+
+                        // Create new logo image
+                        const newImage = document.createElementNS(svgNS, 'image');
+                        newImage.setAttributeNS('http://www.w3.org/1999/xlink', 'href', newLogos[platformName]);
+
+                        // No padding - fill the full space
+                        newImage.setAttribute('x', x);
+                        newImage.setAttribute('y', y);
+                        newImage.setAttribute('width', width);
+                        newImage.setAttribute('height', height);
+                        newImage.style.opacity = '0';
+
+                        svg.appendChild(newImage);
+
+                        // Animate the flip
+                        let flipProgress = 0;
+                        const flipDuration = 800;
+                        const startTime = performance.now();
+
+                        function animateFlip(currentTime) {
+                            const elapsed = currentTime - startTime;
+                            flipProgress = Math.min(elapsed / flipDuration, 1);
+
+                            if (flipProgress < 0.5) {
+                                // First half: shrink original logo
+                                const scale = 1 - (flipProgress * 2);
+                                originalImage.setAttribute('transform', `translate(${centerX}, ${centerY}) scale(${scale}, 1) translate(${-centerX}, ${-centerY})`);
+                            } else {
+                                // Hide original logo
+                                originalImage.style.opacity = '0';
+
+                                // Second half: grow new logo
+                                const scale = (flipProgress - 0.5) * 2;
+                                newImage.style.opacity = '1';
+                                newImage.setAttribute('transform', `translate(${centerX}, ${centerY}) scale(${scale}, 1) translate(${-centerX}, ${-centerY})`);
+                            }
+
+                            if (flipProgress < 1) {
+                                requestAnimationFrame(animateFlip);
+                            } else {
+                                newImage.removeAttribute('transform');
+                            }
+                        }
+
+                        requestAnimationFrame(animateFlip);
+                    }
+                }, index * 300);
+            });
+        }
+
+        async function loadPromoteSVG() {
+            const container = document.getElementById('promote-container');
+            console.log('=== PROMOTE SVG LOADING ===');
+            try {
+                const response = await fetch('Assets/third-section-svgs/promote.svg?v=' + Date.now());
+                const svgText = await response.text();
+                console.log('Promote SVG fetched, length:', svgText.length);
+                container.innerHTML = svgText;
+
+                const svg = container.querySelector('svg');
+                console.log('Promote SVG element:', svg);
+                if (svg) {
+                    svg.classList.add('promote-svg');
+
+                    // Get the boxes and music note
+                    const boxes = Array.from(svg.querySelectorAll('rect')).filter(rect => {
+                        // Filter out the clipPath rect
+                        return !rect.closest('clipPath');
+                    });
+                    const musicNote = svg.querySelector('g');
+
+                    console.log('Boxes found:', boxes.length);
+                    console.log('Music note group:', musicNote);
+
+                    // Hide all boxes initially (scale to 0)
+                    boxes.forEach(box => {
+                        const x = parseFloat(box.getAttribute('x'));
+                        const y = parseFloat(box.getAttribute('y'));
+                        const width = parseFloat(box.getAttribute('width'));
+                        const height = parseFloat(box.getAttribute('height'));
+
+                        // Set transform origin to bottom center of each box
+                        box.style.transformOrigin = `${x + width/2}px ${y + height}px`;
+                        box.style.transform = 'scaleY(0)';
+                        box.style.transition = 'none';
+                    });
+
+                    // Hide music note initially
+                    if (musicNote) {
+                        musicNote.style.opacity = '0';
+                    }
+
+                    // Setup Intersection Observer
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                console.log('=== PROMOTE ANIMATION STARTING ===');
+                                animatePromote(boxes, musicNote);
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    }, { threshold: 0.3 });
+
+                    observer.observe(container);
+                    console.log('Promote observer set up');
+                } else {
+                    console.error('Promote SVG element not found');
+                }
+            } catch (error) {
+                console.error('Error loading promote SVG:', error);
+            }
+        }
+
+        function animatePromote(boxes, musicNote) {
+            console.log('animatePromote called with', boxes.length, 'boxes');
+
+            // Sort boxes by x position (left to right)
+            const sortedBoxes = [...boxes].sort((a, b) => {
+                return parseFloat(a.getAttribute('x')) - parseFloat(b.getAttribute('x'));
+            });
+
+            const boxGrowTime = 500;
+            const delayBetweenBoxes = 200;
+            let delay = 300;
+
+            // Animate each box growing from bottom to top
+            sortedBoxes.forEach((box, index) => {
+                setTimeout(() => {
+                    console.log(`Growing box ${index + 1}`);
+                    box.style.transition = `transform ${boxGrowTime}ms ease-out`;
+                    box.style.transform = 'scaleY(1)';
+                }, delay + (index * (boxGrowTime + delayBetweenBoxes)));
+            });
+
+            // Reveal music note right after the last box finishes growing
+            const lastBoxStartTime = delay + ((sortedBoxes.length - 1) * (boxGrowTime + delayBetweenBoxes));
+            const musicNoteAppearTime = lastBoxStartTime + boxGrowTime + 100; // Just 100ms after last box finishes
+            setTimeout(() => {
+                console.log('Revealing music note');
+                if (musicNote) {
+                    musicNote.style.transition = 'opacity 300ms ease-out';
+                    musicNote.style.opacity = '1';
+                }
+            }, musicNoteAppearTime);
+        }
+
+        async function loadGrowAudienceSVG() {
+            const container = document.getElementById('grow-audience-container');
+            console.log('=== GROW AUDIENCE SVG LOADING ===');
+            try {
+                const response = await fetch('Assets/third-section-svgs/grow audience.svg');
+                const svgText = await response.text();
+                console.log('Grow Audience SVG fetched, length:', svgText.length);
+                container.innerHTML = svgText;
+
+                const svg = container.querySelector('svg');
+                console.log('Grow Audience SVG element:', svg);
+                if (svg) {
+                    svg.classList.add('grow-audience-svg');
+
+                    // Get the orange bar (first rect) and all people paths
+                    const allElements = Array.from(svg.children);
+                    const orangeBar = allElements[0]; // First rect is the orange bar
+                    const peoplePaths = allElements.slice(1); // All other paths are people
+
+                    console.log('Orange bar:', orangeBar);
+                    console.log('People paths found:', peoplePaths.length);
+
+                    // Keep orange bar visible
+                    orangeBar.style.opacity = '1';
+
+                    // Group people by their y position (rows)
+                    const rows = {};
+                    peoplePaths.forEach(path => {
+                        // Extract y position from the path's d attribute or bounding box
+                        const bbox = path.getBBox();
+                        const yPos = Math.round(bbox.y / 80) * 80; // Group by ~80px rows
+                        if (!rows[yPos]) {
+                            rows[yPos] = [];
+                        }
+                        rows[yPos].push(path);
+                    });
+
+                    // Sort rows from bottom to top (highest y to lowest y)
+                    const sortedYPositions = Object.keys(rows).map(Number).sort((a, b) => b - a);
+                    const sortedRows = sortedYPositions.map(y => rows[y]);
+
+                    console.log('Rows detected:', sortedRows.length);
+                    sortedRows.forEach((row, i) => {
+                        console.log(`Row ${i} (from bottom): ${row.length} people at y=${sortedYPositions[i]}`);
+                    });
+
+                    // Hide all people initially
+                    peoplePaths.forEach(path => {
+                        path.style.opacity = '0';
+                    });
+
+                    // Setup Intersection Observer
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                console.log('=== GROW AUDIENCE ANIMATION STARTING ===');
+                                animateGrowAudience(sortedRows);
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    }, { threshold: 0.3 });
+
+                    observer.observe(container);
+                    console.log('Grow Audience observer set up');
+                } else {
+                    console.error('Grow Audience SVG element not found');
+                }
+            } catch (error) {
+                console.error('Error loading grow audience SVG:', error);
+            }
+        }
+
+        function animateGrowAudience(rows) {
+            console.log('animateGrowAudience called with', rows.length, 'rows');
+
+            const rowRevealTime = 300;
+            const delayBetweenRows = 150;
+            let delay = 300;
+
+            // Animate rows from bottom to top (stacking up)
+            rows.forEach((row, rowIndex) => {
+                setTimeout(() => {
+                    console.log(`Revealing row ${rowIndex + 1} from bottom`);
+                    row.forEach(person => {
+                        person.style.transition = `opacity ${rowRevealTime}ms ease-out`;
+                        person.style.opacity = '1';
+                    });
+                }, delay + (rowIndex * (rowRevealTime + delayBetweenRows)));
+            });
+        }
+    </script>
+</body>
+</html>
